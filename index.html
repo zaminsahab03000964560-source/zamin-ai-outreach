@@ -1,51 +1,90 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zamin AI Outreach</title>
-  <style>
-    body { margin: 0; font-family: Arial, sans-serif; background: #101827; color: white; text-align: center; }
-    header { padding: 70px 20px; }
-    h1 { font-size: 42px; }
-    p { color: #d1d5db; line-height: 1.7; }
-    .btn { display: inline-block; padding: 14px 22px; background: #35c9a5; color: #08131d; text-decoration: none; border-radius: 8px; font-weight: bold; }
-    section { padding: 30px 20px; }
-    .services { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
-    .service { background: #1e293b; padding: 24px; border-radius: 12px; max-width: 250px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Z2 Digital | Business Dashboard</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#18263c;--line:#263750;--text:#eef4ff;--muted:#9aabc2;--mint:#43d6b2;--blue:#6aa8ff;--amber:#f3bd63;--red:#ff7f87}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px Inter,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.side{background:#0e192a;border-right:1px solid var(--line);padding:25px 16px;display:flex;flex-direction:column;gap:25px}.brand{display:flex;align-items:center;gap:11px;padding:0 8px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#43d6b2,#448bff);display:grid;place-items:center;color:#071521;font-weight:900;font-size:18px}.brand b{font-size:17px;letter-spacing:.4px}.brand small{display:block;color:var(--muted);margin-top:3px}.nav{display:grid;gap:7px}.nav button{border:0;background:transparent;color:var(--muted);text-align:left;padding:12px;border-radius:10px}.nav button.active,.nav button:hover{background:var(--panel2);color:var(--text)}.nav span{display:inline-block;width:27px;color:var(--mint)}.side-note{margin-top:auto;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:13px;color:var(--muted);font-size:12px;line-height:1.6}.main{padding:28px 34px;max-width:1600px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:28px}.eyebrow{color:var(--mint);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}.top h1{font-size:27px;margin:7px 0}.sub{color:var(--muted)}.actions{display:flex;gap:9px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 14px;border-radius:9px}.btn.primary{background:var(--mint);border-color:var(--mint);color:#071721;font-weight:700}.btn:disabled{opacity:.45;cursor:not-allowed}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px}.stat{padding:17px}.stat label{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:28px;margin:9px 0 4px}.stat small{color:var(--muted)}.content{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}.card{padding:18px;margin-bottom:16px}.card-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.card h2{font-size:16px;margin:0}.muted{color:var(--muted)}.view{display:none}.view.active{display:block}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:600px}th,td{text-align:left;padding:12px 9px;border-bottom:1px solid var(--line);font-size:12px}th{color:var(--muted);font-weight:600}td{color:#dce7f7}.pill{display:inline-block;padding:5px 8px;border-radius:20px;background:#20354c;color:#b8d2ee;font-size:11px}.pill.green{background:#123c36;color:#7ce3c8}.pill.amber{background:#44351e;color:#ffd28a}.empty{padding:25px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}.bars{display:grid;gap:12px}.barrow{display:grid;grid-template-columns:110px 1fr 25px;gap:10px;align-items:center;color:var(--muted);font-size:12px}.track{height:9px;background:#25354a;border-radius:10px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,var(--mint),var(--blue));border-radius:10px}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{color:var(--muted);font-size:12px}.field input,.field select,.field textarea{width:100%;padding:11px;background:#0c1727;border:1px solid var(--line);border-radius:8px;color:var(--text)}.field textarea{min-height:75px;resize:vertical}.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:18px;z-index:5}.modal.open{display:flex}.modalbox{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:22px;width:min(560px,100%);max-height:90vh;overflow:auto}.modalbox h2{margin-top:0}.modalfoot{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.pipeline{display:grid;grid-template-columns:repeat(4,minmax(180px,1fr));gap:12px;overflow:auto}.stage{background:#0e192a;border:1px solid var(--line);border-radius:11px;padding:12px;min-height:140px}.stage h3{font-size:12px;color:var(--muted);margin:0 0 12px}.deal{background:var(--panel2);border-radius:8px;padding:10px;margin-bottom:8px;font-size:12px}.deal small{display:block;color:var(--muted);margin-top:5px}.task{display:flex;align-items:center;gap:9px;padding:11px 0;border-bottom:1px solid var(--line)}.task input{accent-color:var(--mint)}.task span{flex:1}.notice{padding:12px;border-radius:9px;background:#192b40;color:#bfd0e6;font-size:12px;line-height:1.6}.mobile{display:none}
+@media(max-width:900px){.app{grid-template-columns:1fr}.side{padding:12px;position:sticky;top:0;z-index:3;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:3px 7px}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:9px}.side-note{display:none}.main{padding:22px 15px}.stats{grid-template-columns:repeat(2,1fr)}.content{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}.pipeline{grid-template-columns:repeat(4,210px)}}
+@media(max-width:480px){.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:23px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.top h1{font-size:23px}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>Zamin AI Outreach</h1>
-    <p>Helping restaurants grow with social media marketing, Facebook and Instagram ads, and more online orders.</p>
-    <a class="btn" href="mailto:zohanzamin29@gmail.com">Contact Us</a>
-  </header>
-  <section>
-    <h2>Our Services</h2>
-    <div class="services">
-      <div class="service"><h3>Social Media Marketing</h3><p>Build your restaurant's online presence.</p></div>
-      <div class="service"><h3>Facebook & Instagram Ads</h3><p>Reach more local customers.</p></div>
-      <div class="service"><h3>Online Order Growth</h3><p>Help more customers discover your restaurant.</p></div>
-    </div>
-  </section>
-  <section>
-    <h2>Let's Grow Your Restaurant</h2>
-    <p>Contact us to discuss your restaurant's goals.</p>
-    <a class="btn" href="mailto:zohanzamin29@gmail.com">Email Us</a>
-  </section> 
-  
-<script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript"></script>
-
-<vapi-widget 
-public-key="7c30dffe-634b-4ba1-bf0f-e06c336f8f3f"
-
-  assistant-id="71a2e155-47b9-455e-b107-f8d037a863cd"
-  mode="voice"
-  theme="dark"
-  size="compact"
-></vapi-widget>
-
+<div class="app">
+<aside class="side">
+ <div class="brand"><div class="logo">Z2</div><div><b>Z2 DIGITAL</b><small>Business Control Center</small></div></div>
+ <nav class="nav" id="nav">
+  <button class="active" data-view="overview"><span>◈</span> Overview</button>
+  <button data-view="crm"><span>◎</span> CRM & Leads</button>
+  <button data-view="sales"><span>↗</span> Sales Pipeline</button>
+  <button data-view="tasks"><span>☷</span> General Pipeline</button>
+  <button data-view="funnel"><span>▽</span> Sales Funnel</button>
+  <button data-view="approvals"><span>✓</span> Approvals</button>
+  <button data-view="settings"><span>⚙</span> Integrations</button>
+ </nav>
+ <div class="side-note">Your control center. Review work, track progress and approve external actions before they happen.</div>
+</aside>
+<main class="main">
+ <header class="top"><div><div class="eyebrow">Z2 Digital • Operations</div><h1 id="pageTitle">Business Overview</h1><div class="sub" id="today"></div></div><div class="actions"><button class="btn" onclick="exportData()">Export data</button><button class="btn primary" onclick="openLead()">+ Add lead</button></div></header>
+ <section class="view active" id="overview">
+  <div class="stats">
+   <div class="stat"><label>Total leads</label><strong id="sLeads">0</strong><small>Saved in this dashboard</small></div>
+   <div class="stat"><label>Active opportunities</label><strong id="sDeals">0</strong><small>Open sales deals</small></div>
+   <div class="stat"><label>Open tasks</label><strong id="sTasks">0</strong><small>Pending or in progress</small></div>
+   <div class="stat"><label>Awaiting approval</label><strong id="sApprovals">0</strong><small>Nothing sent automatically</small></div>
+  </div>
+  <div class="content">
+   <div class="card"><div class="card-head"><h2>Recent leads</h2><button class="btn" onclick="showView('crm')">View CRM</button></div><div id="recentLeads"></div></div>
+   <div class="card"><div class="card-head"><h2>Sales funnel</h2><button class="btn" onclick="showView('funnel')">Details</button></div><div id="overviewFunnel" class="bars"></div></div>
+  </div>
+  <div class="card"><div class="card-head"><h2>Approval center</h2><button class="btn" onclick="showView('approvals')">Review queue</button></div><div id="overviewApprovals"></div></div>
+  <div class="notice">Local dashboard is ready for manual record keeping. n8n, email and Vapi are not connected to this page yet; their connection status is shown under Integrations.</div>
+ </section>
+ <section class="view" id="crm"><div class="card"><div class="card-head"><h2>CRM & Lead Records</h2><button class="btn primary" onclick="openLead()">+ Add lead</button></div><div id="leadTable"></div></div></section>
+ <section class="view" id="sales"><div class="card"><div class="card-head"><h2>Sales Pipeline</h2><button class="btn primary" onclick="openDeal()">+ Add opportunity</button></div><div id="salesBoard"></div></div></section>
+ <section class="view" id="tasks"><div class="card"><div class="card-head"><h2>General Pipeline & Tasks</h2><button class="btn primary" onclick="openTask()">+ Add task</button></div><div id="taskList"></div></div></section>
+ <section class="view" id="funnel"><div class="card"><div class="card-head"><h2>Sales Funnel</h2><span class="pill">Based on CRM lead stages</span></div><div id="funnelBars" class="bars"></div></div></section>
+ <section class="view" id="approvals"><div class="card"><div class="card-head"><h2>Approval Queue</h2><span class="pill amber">Owner review required</span></div><div id="approvalList"></div><div class="notice" style="margin-top:14px">Approving an item here records your decision only. It does not send an email or place a call until the relevant integration is connected and tested.</div></div></section>
+ <section class="view" id="settings"><div class="card"><h2>Integrations</h2><p class="muted">Connections that will power the automated system.</p><div class="task"><span>n8n automation</span><span class="pill amber">Not connected</span></div><div class="task"><span>Vapi voice calls</span><span class="pill amber">Not connected</span></div><div class="task"><span>Email account</span><span class="pill amber">Not connected</span></div><div class="notice" style="margin-top:15px">Next step: connect a tested n8n webhook and define the secure data exchange. Do not paste private API keys or passwords into this public dashboard.</div></div></section>
+</main>
+</div>
+<div class="modal" id="modal"><div class="modalbox"><h2 id="modalTitle">Add record</h2><form id="recordForm"><div id="formFields" class="formgrid"></div><div class="modalfoot"><button type="button" class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" type="submit">Save record</button></div></form></div></div>
+<script>
+const stages=['New Lead','Contacted','Qualified','Meeting','Proposal','Negotiation','Closed Won','Closed Lost'];
+const funnelStages=['Awareness','Interest','Consideration','Intent','Conversion','Retention','Referral'];
+const read=(k)=>JSON.parse(localStorage.getItem('z2_'+k)||'[]');
+const save=(k,v)=>localStorage.setItem('z2_'+k,JSON.stringify(v));
+let leads=read('leads'),deals=read('deals'),tasks=read('tasks'),approvals=read('approvals'),formMode='';
+document.getElementById('today').textContent=new Date().toLocaleDateString(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+document.getElementById('nav').addEventListener('click',e=>{const b=e.target.closest('button[data-view]');if(b)showView(b.dataset.view)});
+function showView(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));const names={overview:'Business Overview',crm:'CRM & Leads',sales:'Sales Pipeline',tasks:'General Pipeline',funnel:'Sales Funnel',approvals:'Approval Center',settings:'Integrations'};document.getElementById('pageTitle').textContent=names[id]||'Dashboard';render()}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function pill(s){return '<span class="pill">'+esc(s)+'</span>'}
+function render(){
+ document.getElementById('sLeads').textContent=leads.length;document.getElementById('sDeals').textContent=deals.filter(d=>!['Closed Won','Closed Lost'].includes(d.stage)).length;document.getElementById('sTasks').textContent=tasks.filter(t=>!t.done).length;document.getElementById('sApprovals').textContent=approvals.filter(a=>a.status==='Pending').length;
+ const rows=leads.slice().reverse().slice(0,6);document.getElementById('recentLeads').innerHTML=rows.length?tableLeads(rows):'<div class="empty">No leads yet. Add your first lead to begin.</div>';document.getElementById('leadTable').innerHTML=leads.length?tableLeads(leads):'<div class="empty">No CRM records yet. Click Add lead.</div>';
+ document.getElementById('salesBoard').innerHTML='<div class="pipeline">'+stages.map(s=>'<div class="stage"><h3>'+s+' • '+deals.filter(d=>d.stage===s).length+'</h3>'+deals.filter(d=>d.stage===s).map(d=>'<div class="deal"><b>'+esc(d.name)+'</b><small>'+esc(d.company||'')+' · '+esc(d.value||'')+'</small><small>'+esc(d.next||'No next action')+'</small><button class="btn" style="margin-top:8px;padding:5px 8px" onclick="moveDeal(\''+d.id+'\')">Move stage</button></div>').join('')+'</div>').join('')+'</div>';
+ document.getElementById('taskList').innerHTML=tasks.length?tasks.map(t=>'<div class="task"><input type="checkbox" '+(t.done?'checked':'')+' onchange="toggleTask(\''+t.id+'\')"><span style="'+(t.done?'text-decoration:line-through;color:var(--muted)':'')+'">'+esc(t.title)+' <small class="muted">· '+esc(t.due||'No due date')+'</small></span>'+pill(t.done?'Completed':t.status)+'</div>').join(''):'<div class="empty">No tasks yet. Add a task to start your general pipeline.</div>';
+ const counts=[leads.length,leads.filter(x=>['Contacted','Qualified'].includes(x.stage)).length,leads.filter(x=>['Meeting','Proposal','Negotiation'].includes(x.stage)).length,leads.filter(x=>x.stage==='Closed Won').length,leads.filter(x=>x.stage==='Closed Won').length];const labels=['Awareness','Interest','Consideration','Intent','Conversion'];const bars=labels.map((l,i)=>'<div class="barrow"><span>'+l+'</span><div class="track"><div class="fill" style="width:'+(leads.length?Math.min(100,counts[i]/leads.length*100):0)+'%"></div></div><b>'+counts[i]+'</b></div>').join('');document.getElementById('overviewFunnel').innerHTML=bars;document.getElementById('funnelBars').innerHTML=bars;
+ const pending=approvals.filter(a=>a.status==='Pending');document.getElementById('overviewApprovals').innerHTML=pending.length?pending.slice(0,4).map(a=>'<div class="task"><span>'+esc(a.action)+'</span>'+pill('Pending')+'</div>').join(''):'<div class="empty">No actions waiting for approval.</div>';
+ document.getElementById('approvalList').innerHTML=approvals.length?approvals.slice().reverse().map(a=>'<div class="task"><span><b>'+esc(a.action)+'</b><small class="muted" style="display:block">'+esc(a.detail||'')+'</small></span>'+pill(a.status)+(a.status==='Pending'?'<button class="btn primary" onclick="decide(\''+a.id+'\',\'Approved\')">Approve</button><button class="btn" onclick="decide(\''+a.id+'\',\'Rejected\')">Reject</button>':'')+'</div>').join(''):'<div class="empty">Approval queue is empty.</div>';
+}
+function tableLeads(arr){return '<div class="table-wrap"><table><thead><tr><th>Name</th><th>Company</th><th>Email</th><th>Stage</th><th>Next follow-up</th></tr></thead><tbody>'+arr.map(l=>'<tr><td>'+esc(l.name)+'</td><td>'+esc(l.company)+'</td><td>'+esc(l.email)+'</td><td>'+pill(l.stage)+'</td><td>'+esc(l.follow||'—')+'</td></tr>').join('')+'</tbody></table></div>'}
+function openModal(title,fields,mode){formMode=mode;document.getElementById('modalTitle').textContent=title;document.getElementById('formFields').innerHTML=fields;document.getElementById('modal').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+function input(name,label,placeholder='',type='text',full=false){return '<div class="field '+(full?'full':'')+'"><label>'+label+'</label><input name="'+name+'" type="'+type+'" placeholder="'+placeholder+'" '+(name==='name'||name==='title'?'required':'')+'></div>'}
+function select(name,label,opts,full=false){return '<div class="field '+(full?'full':'')+'"><label>'+label+'</label><select name="'+name+'">'+opts.map(o=>'<option>'+o+'</option>').join('')+'</select></div>'}
+function openLead(){openModal('Add CRM lead',input('name','Contact name')+input('company','Company / restaurant')+input('email','Email','name@company.com','email')+input('phone','Phone')+select('stage','Lead stage',stages)+input('follow','Next follow-up date','','date')+input('notes','Notes','Optional', 'text',true),'lead')}
+function openDeal(){openModal('Add sales opportunity',input('name','Deal name')+input('company','Company')+input('value','Deal value')+select('stage','Sales stage',stages)+input('next','Next action','e.g. Prepare proposal','text',true),'deal')}
+function openTask(){openModal('Add task',input('title','Task title')+input('due','Due date','','date')+select('status','Status',['Pending','In Progress'])+input('owner','Owner','Optional'),'task')}
+document.getElementById('recordForm').addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target));const id=crypto.randomUUID();if(formMode==='lead')leads.push({...d,id});if(formMode==='deal')deals.push({...d,id});if(formMode==='task')tasks.push({...d,id,done:false});save('leads',leads);save('deals',deals);save('tasks',tasks);closeModal();e.target.reset();render()});
+function toggleTask(id){tasks=tasks.map(t=>t.id===id?{...t,done:!t.done}:t);save('tasks',tasks);render()}
+function moveDeal(id){const d=deals.find(x=>x.id===id);if(!d)return;const i=stages.indexOf(d.stage);d.stage=stages[(i+1)%stages.length];save('deals',deals);render()}
+function decide(id,status){approvals=approvals.map(a=>a.id===id?{...a,status}:a);save('approvals',approvals);render()}
+function exportData(){const data={leads,deals,tasks,approvals};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='z2-digital-dashboard-data.json';a.click();URL.revokeObjectURL(a.href)}
+render();
+</script>
 </body>
 </html>
